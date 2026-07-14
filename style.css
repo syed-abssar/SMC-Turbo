@@ -1,0 +1,230 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+html body{
+    height: 100%;
+    width: 100%;
+}
+#section-topnav{
+    margin: 0%;
+    padding: 0%;
+}
+#topnav{
+    z-index: 99;
+    position: fixed;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   background-color: rgba(39, 40, 51, 0.965);
+}
+.logo{
+    height: 85px;
+    width: auto;
+    margin-left: 12px;
+}
+#cursor{
+    background-color: orange;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+    position: fixed;
+    filter: blur(10px);
+}
+#links{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    list-style: none;
+    text-decoration: none;
+    margin-top: 25px;
+}
+.links a{
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-weight: 600;
+    font-size: large;
+    border-radius: 5px;
+    padding: 8px;
+    border-bottom: 1.8px solid transparent;
+    color: lightgray;
+    transition: all 0.5 ease;
+}
+#links li a.active{
+    color: rgb(52, 96, 226);
+    border-color: royalblue;
+}
+#links li a:hover{
+    color: royalblue;
+    border-color: royalblue;
+}
+#buttontop{
+    display: none;
+}
+#main-icons{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-right: 4%;
+    gap: 20px;
+}
+#profile i{
+    background-color: transparent;
+}
+#buttontop{
+        display: none;
+}
+.log-sgin-up a{
+    color: white;
+    text-decoration: none;
+}
+.white-sgin-up a{
+    color: rgb(52, 96, 226) !important;
+ }
+ .white-sgin-up a:hover{
+    color: white !important;
+ }
+.phns{
+   margin-right: 10px;
+}
+.phn-s{
+    margin-right: 20px;
+    color: white;
+}
+.phn-s a:hover{
+    color: white !important;
+}
+.alert-color{
+    background-color: rgba(44, 46, 62, 0.965);
+    color: white;
+}
+@media (max-width:950px) {
+    #links{
+        display: none;
+        gap: 20px !important;
+    }
+    .canvaslogo{
+          margin: auto;
+          align-items: center;
+          align-content: center;
+          margin-left: 89px;
+    }
+    .logo{
+        height: 66px;
+    }
+    .canvaslogo{
+        height: 80px !important;
+    }
+    .line{
+        height: 2px;
+        width: 100%;
+      background-color: rgb(52, 96, 226);
+      filter: blur(1px);
+    }
+    #canvas-link{
+        margin-top: 30%;
+        text-align: center;
+        list-style: none;
+        text-decoration: none;
+    }
+    .canvas-link{
+        margin-top: 8%;
+    }
+    .canvas-link a{
+        text-decoration: none;
+        letter-spacing: 1px;
+        font-weight: 600;
+        font-size: large;
+        border-radius: 5px;
+        padding: 8px;
+        border-bottom: 1.8px solid transparent;
+        color: black;
+        transition: all 0.5 ease;
+    }
+    #canvas-link li a.active{
+        color: rgb(52, 96, 226);
+        border-color: rgb(52, 96, 226);
+    }
+    #canvas-link li a:hover{
+        color: rgb(52, 96, 226);
+        border-color: rgb(52, 96, 226);
+    }
+    #buttontop{
+        color: white;
+    display: block;
+    cursor: pointer;
+}
+#buttontop a i:hover{
+    color: rgb(52, 96, 226);
+}
+#dropdown1{
+    position: fixed;
+}
+#profile-not{
+    display: none;
+}
+#profile1{
+    font-size: 33px;
+    color: rgb(115, 113, 110);
+}
+#profile1:hover{
+    color: rgb(52, 96, 226);
+}
+.log-sgin{
+    margin-top: 50%;
+}
+.log-sgin a{
+    text-decoration: none !important;
+    color: white;
+}
+.phns{
+    margin-right: 10px;
+ }
+ .white-sgin a{
+    text-decoration: none !important;
+    color: rgb(52, 96, 226) !important;
+ }
+}
+@media (max-width: 767px) {
+    #sigin-btn button {
+      margin-right: 6px;
+      font-size: 12px;
+      padding: 0.45rem;
+    }
+
+  }
+
+/*line break code*/
+.linebreak{
+    content: '';
+    width: 25%;
+    height: 8px;
+    background-color: 
+    rgb(25 84 252);
+    margin: auto;
+    opacity: .50;
+}
+/*footer*/
+#footer{
+    width: 100%;
+    
+}
+#footer a{
+    text-decoration: none !important;
+}
+.text-reset a:hover{
+    color:  royalblue;
+}
+.hover-effect:hover{
+    color:  royalblue;
+}
+.fa-solid, .fas {
+    color: rgb(23, 48, 120);
+    font-weight: 900;
+}
+.rightprofile:hover{
+    color: royalblue;
+}
+
+/*plans*/

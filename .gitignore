@@ -1,0 +1,25 @@
+# Environment
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Uploaded files (keep structure, ignore content)
+uploads/*
+!uploads/.gitkeep
+
+# Dependencies
+profile/PHPMailer/
+
+# Runtime
+output/
+*.tmp

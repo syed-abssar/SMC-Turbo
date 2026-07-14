@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap');
+.row-my {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content:center;
+  text-align: center;
+}
+.container-card {
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  background-color: rgba(38, 65, 112, 0.25);
+  border-radius: 12px;
+  border: 1px solid rgba(44, 76, 172, 0.125);  
+  padding: 340px 10px 20px 10px;  
+  filter: drop-shadow(0 30px 10px rgba(26, 110, 237, 0.125));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content:center;
+  text-align: center;
+}
+/*.card-2{
+  display: flex;
+  position: absolute;
+  justify-content: flex-end;
+  margin-left: 50%;
+
+}
+.card-2 .container-card{
+  padding: 340px 150px 20px 150px;
+}
+  /* image animation */
+.card {
+  width: var(--card-width);
+  height: var(--card-height);
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  padding: 0 160px;
+  perspective: 2500px;
+  margin: 0px ;
+}
+
+.cover-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wrapper {
+  transition: all 0.5s;
+  position: absolute;
+  width: 100%;
+  z-index: -1;
+}
+
+.card:hover .wrapper {
+  transform: perspective(900px) translateY(-5%) rotateX(25deg) translateZ(0);
+  box-shadow: 2px 35px 32px -8px rgba(0, 0, 0, 0.75);
+  -webkit-box-shadow: 2px 35px 32px -8px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: 2px 35px 32px -8px rgba(0, 0, 0, 0.75);
+}
+
+.wrapper::before,
+.wrapper::after {
+  content: "";
+  opacity: 0;
+  width: 100%;
+  height: 80px;
+  transition: all 0.5s;
+  position: absolute;
+  left: 0;
+}
+.wrapper::before {
+  top: 0;
+  height: 100%;
+}
+.wrapper::after {
+  bottom: 0;
+  opacity: 1;
+  background-image: linear-gradient(
+    to bottom,
+    transparent 46%,
+    rgba(12, 13, 19, 0.5) 68%,
+    rgba(12, 13, 19) 97%
+  );
+}
+
+.card:hover .wrapper::before,
+.wrapper::after {
+  opacity: 1;
+}
+
+.card:hover .wrapper::after {
+  height: 120px;
+}
+.title {
+  width: 100%;
+  transition: transform 0.5s;
+}
+.card:hover .title {
+  transform: translate3d(0%, -50px, 100px);
+}
+
+.character {
+  width: 100%;
+  opacity: 0;
+  transition: all 0.5s;
+  position: absolute;
+  z-index: -1;
+}
+
+.card:hover .character {
+  opacity: 1;
+  transform: translate3d(0%, -30%, 100px);
+}
+.my-btn a{
+  color: white;
+  text-decoration: none;
+}
+
+@media (max-width:830px) {
+  .wrapper {
+    width: 100%;
+  }
+  .container-card{
+    padding: 300px 100px 20px 100px;
+  }
+}
+@media (max-width:750px) {
+  .container-card{
+    padding: 230px 10px 20px 10px;
+  }
+}
